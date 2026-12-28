@@ -25,7 +25,7 @@ echo $'\nMemory Information: '
 free -h
 
 echo $'\nDisk Usage: '
-df -h
+df -h /
 
 
 echo $'\n====================================='
